@@ -33,10 +33,12 @@ Esta guía partirá de las mismas situaciones ficticias que la [guía para adole
 ### 4. Aprendizaje y funciones ejecutivas
 
 - **Situación equivalente:** [guía para adolescentes, sección 4](adolescentes.md#4-aprendizaje-y-funciones-ejecutivas).
-- **Preguntas para abrir la conversación (borrador):** pendientes; identificar qué habilidad se practica y qué parte se delega.
-- **Criterios para acordar límites (borrador):** pendientes; considerar reglas del establecimiento y necesidades de aprendizaje.
+- **Situación cotidiana (borrador):** el adolescente tiene que entregar un resumen y empieza por escribir lo que entendió antes de pedir a la IA dos preguntas que le permitan comprobar si puede explicarlo por su cuenta.
+- **Pregunta para abrir la conversación (borrador):** «¿Qué parte de la tarea quieres aprender a hacer por tu cuenta y en cuál te vendría bien una pista?».
+- **Criterios para acordar límites (borrador):** ajustar el acompañamiento a la autonomía de cada adolescente; identificar qué habilidad se practica y qué parte se delega; considerar las reglas del establecimiento y las necesidades de aprendizaje.
 - **Respuesta concreta de la persona adulta (borrador):** pendiente.
 - **Cuándo involucrar a la escuela o buscar apoyo profesional (borrador):** pendiente.
+- **Referencia de trabajo:** [Gámez Cruz (2026)](../fuentes/referencias.md#6-gámez-cruz-2026), artículo de divulgación y orientación profesional.
 
 ### 5. Criterio, creatividad y derechos
 
