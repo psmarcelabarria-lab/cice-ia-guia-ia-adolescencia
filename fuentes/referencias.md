@@ -1,7 +1,7 @@
 # Referencias iniciales
 
 > **Estado: Propuesta de trabajo / borrador para revisión del Consejo.**
-> Verificación de enlaces realizada el **30 de noviembre de 2026**. La verificación confirma destino y pertinencia general, no valida todavía cada orientación que se redacte.
+> Verificación de enlaces realizada el **30 de noviembre y el 2 de diciembre de 2026**. La verificación confirma destino y pertinencia general, no valida todavía cada orientación que se redacte.
 
 ## Cómo se clasifican
 
@@ -50,10 +50,22 @@
 - **Estado:** verificado en PNAS; estudio publicado en 2025.
 - **Límite de interpretación:** no usarlo como prueba de efectos generales en atención, memoria de trabajo o tolerancia a la frustración.
 
+## 6. Gámez Cruz (2026)
+
+- **Referencia:** Gámez Cruz, Maribel (3 de noviembre de 2026). *Ni prohibir ni delegar: cómo enseñar a usar bien la IA desde los 8 a los 18 años*. Blog de Psicología del Colegio Oficial de la Psicología de Madrid.
+- **Temas que apoya:** aprendizaje y funciones ejecutivas; acompañamiento de familias y cuidadores.
+- **Tipo:** artículo de divulgación y orientación profesional.
+- **Enlace:** [Artículo en el Blog de Psicología del Colegio Oficial de la Psicología de Madrid](https://blogpsicologia.copmadrid.org/ni-prohibir-ni-delegar-como-ensenar-a-usar-bien-la-ia-desde-los-8-a-los-18-anos/)
+- **Aporte al eje de aprendizaje:** propone ajustar el acompañamiento hacia una autonomía creciente y usar la IA como apoyo para pensar, verificar y practicar, en vez de delegar la tarea completa.
+- **Aporte a familias y cuidadores:** ofrece preguntas y criterios prácticos para conversar sobre qué parte quiere aprender el adolescente, qué ayuda necesita y qué está delegando.
+- **Estado:** enlace, autoría y fecha mostrada por la publicación verificados el 2 de diciembre de 2026.
+- **Límite de interpretación:** los cuatro tramos de edad son una propuesta de orientación profesional para discutir, no evidencia de efectos demostrados en cada tramo. La revisión sobre delegación cognitiva citada por el artículo estudia educación superior y no debe extrapolarse a estudiantes escolares.
+
 ## Hipótesis abiertas
 
 - Posibles efectos más amplios del uso de IA sobre atención, memoria de trabajo o tolerancia a la frustración.
 - Condiciones en que el uso repetido podría desplazar apoyo humano.
 - Diferencias por edad, contexto, accesibilidad y necesidades de aprendizaje.
+- Adecuación de los tramos de edad propuestos por Gámez Cruz al alcance que defina el Consejo.
 
 Estas preguntas requieren búsqueda y evaluación adicional de evidencia antes de redactar recomendaciones.

@@ -31,10 +31,12 @@ Cada tema se desarrollará desde una situación ficticia y cercana. La versión 
 
 ### 4. [Aprendizaje y funciones ejecutivas](../temas/aprendizaje-y-funciones-ejecutivas.md)
 
-- **Situación cotidiana (borrador):** pendiente de redacción y revisión.
-- **Qué hacer (borrador):** pedir una pista, ordenar una tarea o practicar una explicación; ejemplos pendientes.
+- **Situación cotidiana (borrador):** tienes que entregar un resumen.
+- **Qué hacer (borrador):** escribe primero lo que entendiste y luego pide a la IA que te haga dos preguntas para comprobar si puedes explicarlo por tu cuenta.
 - **Qué cuidar (borrador):** identificar qué habilidad se practica y qué parte se delega.
 - **A quién acudir (borrador):** pendiente; considerar apoyos educativos y necesidades de aprendizaje.
+- **Para conversar en familia:** vea la [versión para familias y cuidadores](familias-y-cuidadores.md#4-aprendizaje-y-funciones-ejecutivas).
+- **Referencia de trabajo:** [Gámez Cruz (2026)](../fuentes/referencias.md#6-gámez-cruz-2026), artículo de divulgación y orientación profesional.
 
 ### 5. [Criterio, creatividad y derechos](../temas/criterio-creatividad-y-derechos.md)
 
